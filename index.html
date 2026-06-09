@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vapepie Club | Vape Catalog</title>
+    <meta name="description" content="Browse Vapepie devices, pod systems, product photos, and flavors. Catalog only. No checkout.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
+      <div class="age-panel">
+        <p class="eyebrow">Adult catalog</p>
+        <h1 id="ageTitle">Are you of legal smoking age?</h1>
+        <p>This website shows vaping products and is intended only for adults who can legally view tobacco or nicotine products in their area.</p>
+        <div class="age-actions">
+          <button class="button primary" id="enterSite" type="button">Yes, enter</button>
+          <a class="button ghost" href="https://www.google.com/">No, leave</a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Vapepie Club home">
+        <span class="brand-mark">VP</span>
+        <span>
+          <strong>Vapepie Club</strong>
+          <small>Catalog only</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#products">Products</a>
+        <a href="#flavors">Flavors</a>
+        <a href="#info">Info</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <img src="https://img.shopshop.cloud/uploader/846/pc_b0abe8.jpg" alt="">
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Vapepie Club</p>
+          <h1>Browse devices, flavors, and styles.</h1>
+          <p class="hero-copy">A clean product catalog for people to look at vapes, compare puff counts, and see flavor choices. No cart, no checkout, no rewards popup, no WhatsApp button.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#products">View Products</a>
+            <a class="button light" href="#flavors">Explore Flavors</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="notice-band" aria-label="Catalog notice">
+        <span>No online checkout</span>
+        <span>Product details only</span>
+        <span>Prices are editable</span>
+      </section>
+
+      <section class="filters" id="products">
+        <div>
+          <p class="eyebrow">Catalog</p>
+          <h2>Featured Vapepie Products</h2>
+        </div>
+        <div class="filter-controls" role="group" aria-label="Product filters">
+          <button class="chip active" type="button" data-filter="all">All</button>
+          <button class="chip" type="button" data-filter="Disposable">Disposables</button>
+          <button class="chip" type="button" data-filter="Pod System">Pods</button>
+          <button class="chip" type="button" data-filter="Bundle">Bundles</button>
+        </div>
+      </section>
+
+      <section class="product-grid" id="productGrid" aria-live="polite"></section>
+
+      <section class="flavor-section" id="flavors">
+        <div class="section-heading">
+          <p class="eyebrow">Flavor finder</p>
+          <h2>Popular Flavor Names</h2>
+          <p>Click any product card to see which flavors are available for that device.</p>
+        </div>
+        <div class="flavor-cloud" id="flavorCloud"></div>
+      </section>
+
+      <section class="info-section" id="info">
+        <div>
+          <p class="eyebrow">How this works</p>
+          <h2>Made for browsing, not buying.</h2>
+        </div>
+        <div class="info-grid">
+          <article>
+            <h3>No Checkout</h3>
+            <p>There are no cart buttons, payment buttons, coupon popups, or buy-now links.</p>
+          </article>
+          <article>
+            <h3>Clickable Products</h3>
+            <p>Visitors can open product details, view specs, and scan flavor lists.</p>
+          </article>
+          <article>
+            <h3>Easy Price Updates</h3>
+            <p>Prices live in one data list inside <code>script.js</code>, so they are simple to change.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="productModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <article class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="icon-button" type="button" aria-label="Close product details" data-close-modal>&times;</button>
+        <div class="modal-layout">
+          <div class="modal-image-wrap">
+            <img id="modalImage" src="" alt="">
+          </div>
+          <div class="modal-content">
+            <p class="eyebrow" id="modalCategory"></p>
+            <h2 id="modalTitle"></h2>
+            <p class="modal-description" id="modalDescription"></p>
+            <div class="spec-list" id="modalSpecs"></div>
+            <div class="modal-price">
+              <span>Display price</span>
+              <strong id="modalPrice"></strong>
+            </div>
+            <h3>Flavors</h3>
+            <div class="flavor-list" id="modalFlavors"></div>
+            <p class="catalog-only">Catalog only. This website does not process orders or payments.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <footer class="site-footer">
+      <strong>Vapepie Club</strong>
+      <span>Adult product catalog. No checkout available.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
